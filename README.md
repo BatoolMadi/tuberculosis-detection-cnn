@@ -1,2 +1,2 @@
-# tuberculosis-detection-cnn
-Convolutional Neural Network (CNN) model for detecting Tuberculosis from chest X-ray images
+# contract-classification-distilbert
+Fine-tuned DistilBERT model for automatic classification of legal contracts into 13 predefined categories
